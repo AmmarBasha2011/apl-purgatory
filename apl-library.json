@@ -1,0 +1,20 @@
+{
+  "name": "purgatory",
+  "package": "purgatory",
+  "version": "1.0.0",
+  "title": "مكتبة purgatory — مكتبة purgatory للغة APL للغة APL",
+  "description": "مكتبة purgatory للغة APL. كلمات عربية للغة APL تلف حزمة purgatory.",
+  "entry": "purgatory_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "purgatory"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "purgatory"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-purgatory"
+}
